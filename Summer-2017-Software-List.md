@@ -12,7 +12,8 @@ https://git-scm.com/downloads
 https://www.virtualbox.org/wiki/Downloads
  
 **Vagrant**  
-https://www.vagrantup.com/downloads.html 
+https://www.vagrantup.com/downloads.html (choose Windows (32/64 bit or Mac OS X) 
+![Vagrant](http://airpollution.calit2.net/wiki-images/vagrant.png) 
 
 If you are using Windows, then you should also download these too:  
 **Microsoft .NET Framework 4.5.2**  
