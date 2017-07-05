@@ -20,7 +20,7 @@ https://www.vagrantup.com/downloads.html (choose Windows (32/64 bit or Mac OS X)
 ![Vagrant](http://airpollution.calit2.net/wiki-images/vagrant.png) 
 
 ## Windows Users
-Windows users should download the following. Note: you might already have them installed ...  
+Windows users should download the following if you do not have them installed already    
 * **Microsoft .NET Framework 4.5.2**  
 https://www.microsoft.com/en-us/download/details.aspx?id=42642 (4.5.2)
 ![.NET Framework 4.5.2](http://airpollution.calit2.net/wiki-images/net_4.5.2.png) 
