@@ -9,7 +9,8 @@ https://dev.mysql.com/downloads/workbench/
 https://git-scm.com/downloads
  
 **VirtualBox**  
-https://www.virtualbox.org/wiki/Downloads
+https://www.virtualbox.org/wiki/Downloads (choose Windows hosts or OS X Hosts)  
+![VirtualBox](http://airpollution.calit2.net/wiki-images/virtual_box.png) 
  
 **Vagrant**  
 https://www.vagrantup.com/downloads.html (choose Windows (32/64 bit or Mac OS X) 
