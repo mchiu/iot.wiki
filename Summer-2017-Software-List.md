@@ -1,8 +1,7 @@
 # Summer 2017 Software List
 
 Everyone should download the following:  
-
-**MySQL Workbench**  
+* **MySQL Workbench**  
 https://dev.mysql.com/downloads/workbench/ (select Operating System)
 ![MySQL Workbench](http://airpollution.calit2.net/wiki-images/mysql_workbench.png) 
 Mac users should download the "Mac OS X (x86, 64-bit), DMG Archive"  
