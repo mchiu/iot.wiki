@@ -19,5 +19,5 @@ If you are using Windows, then you should also download these too:
 https://www.microsoft.com/en-us/download/details.aspx?id=42642 (4.5.2)
 
 **Microsoft Visual C++ 2015 Redistributable Package** (x86 or x64)  
-https://www.microsoft.com/en-us/download/details.aspx?id=40784
+https://www.microsoft.com/en-us/download/details.aspx?id=48145
  
