@@ -6,7 +6,8 @@ Everyone should download the following:
 https://dev.mysql.com/downloads/workbench/
 
 **Git**  
-https://git-scm.com/downloads
+https://git-scm.com/downloads (choose Windows or Mac OS X)  
+![git](http://airpollution.calit2.net/wiki-images/git.png) 
  
 **VirtualBox**  
 https://www.virtualbox.org/wiki/Downloads (choose Windows hosts or OS X Hosts)  
