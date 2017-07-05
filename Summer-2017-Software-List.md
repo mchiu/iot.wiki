@@ -3,7 +3,10 @@
 Everyone should download the following:  
 
 **MySQL Workbench**  
-https://dev.mysql.com/downloads/workbench/
+https://dev.mysql.com/downloads/workbench/ (select Operating System)
+![MySQL Workbench](http://airpollution.calit2.net/wiki-images/mysql_workbench.png) 
+Mac users should download the "Mac OS X (x86, 64-bit), DMG Archive"  
+Windows users should download the "Other Downloads: Windows (x86, 64-bit), MSI Installer"
 
 **Git**  
 https://git-scm.com/downloads (choose Windows or Mac OS X)  
