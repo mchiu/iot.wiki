@@ -1,6 +1,6 @@
 # Summer 2017 Software List
 
-Everyone should download the following:  
+Everyone should download the following software. It might be helpful to put them all in a new folder:  
 * **MySQL Workbench**  
 https://dev.mysql.com/downloads/workbench/ (select Operating System)
 ![MySQL Workbench](http://airpollution.calit2.net/wiki-images/mysql_workbench.png) 
