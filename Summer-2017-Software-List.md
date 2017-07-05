@@ -14,7 +14,7 @@ https://www.virtualbox.org/wiki/Downloads
 **Vagrant**  
 https://www.vagrantup.com/downloads.html 
 
-If you are using Windows, then you should also download these:
+If you are using Windows, then you should also download these too:  
 **Microsoft .NET Framework 4.5.2**  
 https://www.microsoft.com/en-us/download/details.aspx?id=42642 (4.5.2)
 
