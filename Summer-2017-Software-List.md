@@ -25,3 +25,6 @@ https://www.microsoft.com/en-us/download/details.aspx?id=42642 (4.5.2)
 **Microsoft Visual C++ 2015 Redistributable Package** (x86 or x64)  
 https://www.microsoft.com/en-us/download/details.aspx?id=48145
 ![Visual Studio 2015](http://airpollution.calit2.net/wiki-images/visual_studio_2015.png) 
+
+Select x64 (64-bit) or x86 (32-bit)  
+![x64 or x86](http://airpollution.calit2.net/wiki-images/vc_redist.png) 
