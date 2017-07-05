@@ -2,22 +2,22 @@
 
 Everyone should download the following:  
 
-**MySQL Workbench**
-  https://dev.mysql.com/downloads/workbench/
+**MySQL Workbench**  
+https://dev.mysql.com/downloads/workbench/
 
-**Git**
-  https://git-scm.com/downloads
+**Git**  
+https://git-scm.com/downloads
  
-**VirtualBox**
-  https://www.virtualbox.org/wiki/Downloads
+**VirtualBox**  
+https://www.virtualbox.org/wiki/Downloads
  
-**Vagrant**
-  https://www.vagrantup.com/downloads.html 
+**Vagrant**  
+https://www.vagrantup.com/downloads.html 
 
 If you are using Windows, then you should also download these:
-**Microsoft .NET Framework 4.5.2**
-  https://www.microsoft.com/en-us/download/details.aspx?id=42642 (4.5.2)
+**Microsoft .NET Framework 4.5.2**  
+https://www.microsoft.com/en-us/download/details.aspx?id=42642 (4.5.2)
 
-**Microsoft Visual C++ 2015 Redistributable Package** (x86 or x64)
-  https://www.microsoft.com/en-us/download/details.aspx?id=40784
+**Microsoft Visual C++ 2015 Redistributable Package** (x86 or x64)  
+https://www.microsoft.com/en-us/download/details.aspx?id=40784
  
