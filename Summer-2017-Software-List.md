@@ -1,36 +1,23 @@
-##Software Downloads
-Git  
-  https://git-scm.com/downloads
-  
-VirtualBox  
-  https://www.virtualbox.org/wiki/Downloads
-  
-Vagrant  
-  https://www.vagrantup.com/downloads.html
+# Summer 2017 Software List
 
-MySQL Workbench (optional)
+Everyone should download the following:  
+
+**MySQL Workbench**
   https://dev.mysql.com/downloads/workbench/
 
-Install Git, Vagrant, and VirtualBox.  
+**Git**
+  https://git-scm.com/downloads
+ 
+**VirtualBox**
+  https://www.virtualbox.org/wiki/Downloads
+ 
+**Vagrant**
+  https://www.vagrantup.com/downloads.html 
 
-Load "git bash" application. Change directories to wherever you'd like to do your programming work. If you want to do it in your Documents directory, you might type this:
-"cd c:\Users\whoever\Documents   
+If you are using Windows, then you should also download these:
+**Microsoft .NET Framework 4.5.2**
+  https://www.microsoft.com/en-us/download/details.aspx?id=42642 (4.5.2)
 
-Then type the following to download some files into a new "webprogramming" directory:
-git clone https://github.com/panique/vagrant-lamp-bootstrap.git webprogramming
-
-change directories to the webprogramming:  
-"cd webprogramming"  
-
-Start vagrant:  
-"vagrant up"  
-
-SSH to VM:
-"vagrant ssh"
-
-Quit out of VM:  
-Ctrl-D  
-
-Shut down Vagrant  
-"vagrant halt"  
-  https://www.dev-metal.com/super-simple-vagrant-lamp-stack-bootstrap-installable-one-command/
+**Microsoft Visual C++ 2015 Redistributable Package** (x86 or x64)
+  https://www.microsoft.com/en-us/download/details.aspx?id=40784
+ 
