@@ -2,4 +2,5 @@
 Notepad++
 
 ## Mac  
-Textwrangler
+[BBEdit](https://www.barebones.com/products/bbedit/download.html)  
+[Sequel Pro] (https://sequelpro.com/download)
