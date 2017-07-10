@@ -2,7 +2,7 @@
 On Mac OS, I will be creating a directory in /Users/mchiu/IOT/2017 ... /Users/mchiu/IOT/2017/htdocs  
 In Windows, I will be creating a directory in c:\Users\mchiu\Documents\IOT\2017 ... c:\Users\mchiu\Documents\IOT\2017\htdocs  
 
-1a. Change to the "htdocs" directory
+1a. Change to the "htdocs" directory  
 1b. Go to the Shared Drive "week 1/htdocs" folder and save 2 files (Vagrantfile and bootstrap.sh) to your local "htdocs" directory.  
 
 2.  Open your Terminal app  
