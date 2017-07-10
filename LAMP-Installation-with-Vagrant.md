@@ -1,5 +1,5 @@
 1. Create a directory "htdocs" on your laptop where you want to store your web files.   
-On Mac OS, I will be creating a directory in /Users/mchiu/IOT/2017 ... /Users/mchiu/IOT/2017/htdocs  
+On Mac OS, I will be creating a directory in /Users/mchiu/Documents/IOT/2017 ... /Users/mchiu/Documents/IOT/2017/htdocs  
 In Windows, I will be creating a directory in c:\Users\mchiu\Documents\IOT\2017 ... c:\Users\mchiu\Documents\IOT\2017\htdocs  
 
 1a. Change to the "htdocs" directory  
