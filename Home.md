@@ -1,3 +1,3 @@
-Welcome to the Qualcomm Institute Internet of Things Summer Program Wiki.  
+Welcome to the Qualcomm Institute Internet of Things Program Wiki.  
 
-The current program is [Summer 2017](Summer-2017).
+The current program is [Winter 2018](Winter-2018).
